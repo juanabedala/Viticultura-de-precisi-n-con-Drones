@@ -41,8 +41,7 @@ Flujo de trabajo geoespacial y de visión artificial basado en imágenes captura
 
 ## 📸 Resultados y Capas Procesadas
 
-*Espacio para agregar capturas:*
-* ![Vuelo de Dron](https://raw.githubusercontent.com/juanabedala/Viticultura-de-precisi-n-con-Drones/main/images/vueloDron.png)
+* ![Vuelo de Dron](./images/vueloDron.png)
 * `![Detección de plantas faltantes en viñedo con YOLOv8](./ruta-a-captura-yolo.jpg)`
 
 ---
