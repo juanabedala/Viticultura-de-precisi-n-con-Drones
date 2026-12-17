@@ -42,7 +42,8 @@ Flujo de trabajo geoespacial y de visión artificial basado en imágenes captura
 ## 📸 Resultados y Capas Procesadas
 
 * ![Vuelo de Dron](./images/vueloDron.png)
-* `![Detección de plantas faltantes en viñedo con YOLOv8](./ruta-a-captura-yolo.jpg)`
+* ![Modelo digital de 3 bandas](./images/ModeloDigital3Bandas.png)
+* ![Orthophoto](./images/orthofhoto.png)
 
 ---
 
